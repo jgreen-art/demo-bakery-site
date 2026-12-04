@@ -1,0 +1,1 @@
+body{font:18px/1.6 system-ui;margin:0;color:#142f2a;background:#f9f3e0}.test-banner{padding:1rem;background:#142f2a;color:white;font-weight:bold}header,main,footer{padding:1rem;max-width:65rem;margin:auto}header>img{width:150px}nav{display:flex;flex-wrap:wrap;gap:1rem}img{max-width:100%;height:auto}main img{width:200px}a{color:#14573d}footer{border-top:1px solid #14573d}

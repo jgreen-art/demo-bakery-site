@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Image alternatives | Brightloaf Demo Bakery</title>
+	<meta name="description" content="Brightloaf Demo Bakery is a fictional bakery for controlled tests. These pages describe the planted bread, pastry, catering and wholesale examples.">
+	<meta property="og:site_name" content="Brightloaf Demo Bakery">
+	
+	<link rel="stylesheet" href="style.css">
+	<!-- Owner installs a DEVELOPMENT connection snippet here only for the separate snippet run. No token is supplied. -->
+</head>
+<body>
+<aside class="test-banner">Test website, not a real business.</aside>
+<header><img src="img/bakery-logo.svg" alt="Brightloaf Demo Bakery logo"><nav><a href="./">Brightloaf Demo Bakery</a> <a href="about.html">About us</a> <a href="menu.html">Menu</a> <a href="catering.html">Catering</a> <a href="wholesale.html">Wholesale</a> <a href="contact.html">Contact</a> <a href="images.html">Sourdough and croissant illustrations</a> <a href="entities.html">Bread &amp; pastry notes</a> <a href="controls.html">Good controls</a> <a href="old-menu.html">Old menu</a> <a href="menu-alias.html">Menu alias</a> <a href="private-tasting.html">Private tasting</a></nav></header>
+<main><h1>Sourdough and croissant illustrations</h1><p>Sourdough and croissant illustrations below test missing, decorative, nested, hidden and noscript image alternatives.</p><img id="missing-alt" src="img/croissant.svg">
+<a href="menu.html"><div><figure><span><img id="nested-alt" src="img/sourdough-loaf.svg"></span></figure></div></a>
+<img id="decorative" src="img/decorative-divider.svg" alt="">
+<noscript><img id="noscript-control" src="img/croissant.svg"></noscript>
+<div hidden><img id="hidden-control" src="img/sourdough-loaf.svg"></div>
+<div aria-hidden="true"><img id="aria-hidden-control" src="img/sourdough-loaf.svg"></div>
+<div style="display:none"><img id="css-hidden-control" src="img/sourdough-loaf.svg"></div>
+<a href="menu.html"><div><img id="lazy-control" class="lazyload" data-src="img/sourdough-loaf.svg" alt=""><noscript><img src="img/sourdough-loaf.svg" alt=""></noscript></div></a>
+<img id="opaque-control" src="img/asset-928.svg"></main>
+<footer>Controlled Auto-Fix lab. No real business, orders, contact details or customer data.</footer>
+</body>
+</html>
